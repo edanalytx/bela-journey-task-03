@@ -28,3 +28,5 @@ make test
 | `offer` | 1 if the day is inside an offer of that product | 0 or 1 |
 
 `make baseline` splits the sales by date and writes a simple demand rule and its error to `reports/demand/`.
+
+`make train` compares two random forests on the training days and scores the better one once on September.

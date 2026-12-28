@@ -26,3 +26,5 @@ make test
 | `weekday` | Weekday of the sale | Monday to Sunday |
 | `units_sold` | Sold at the counter and in the app together | units |
 | `offer` | 1 if the day is inside an offer of that product | 0 or 1 |
+
+`make baseline` splits the sales by date and writes a simple demand rule and its error to `reports/demand/`.

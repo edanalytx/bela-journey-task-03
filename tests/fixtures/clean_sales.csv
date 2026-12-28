@@ -1,0 +1,9 @@
+entry_no,sale_date,product_code,category,weekday,units_sold,offer
+S0,2025-08-02,G1,Dairy,Saturday,900,0
+S1,2025-08-09,G1,Dairy,Saturday,50,0
+S2,2025-08-16,G1,Dairy,Saturday,54,0
+S3,2025-08-23,G1,Dairy,Saturday,46,0
+S4,2025-08-30,G1,Dairy,Saturday,60,0
+S5,2025-08-31,G1,Dairy,Sunday,20,0
+T1,2025-09-06,G1,Dairy,Saturday,60,1
+T2,2025-09-07,G1,Dairy,Sunday,17,0

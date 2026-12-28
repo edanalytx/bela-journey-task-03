@@ -1,0 +1,4 @@
+entry_no,date,product_code,counter_units,app_units
+G1E,08/03/2025,G1,30,12
+G2E,09/03/2025,G1,10,0
+B1,08/03/2025,G1,-3,0

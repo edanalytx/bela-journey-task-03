@@ -12,8 +12,8 @@ setup:            ## make a virtual environment and install the libraries
 doctor:           ## check your laptop is ready, with the fix for anything missing
 	$(PY) tools/doctor.py
 
-data:             ## build the dataset (the example only loads and checks orders.csv)
-	$(PY) -m src.load
+data:             ## join the till with the offers and write the clean sales
+	$(PY) -m src.join_sales
 
 test:             ## run every test, the same way GitHub Actions does
 	$(PY) .ttrp/run_tests.py

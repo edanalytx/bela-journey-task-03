@@ -20,6 +20,7 @@ def offer_days(offers):
 
 
 def reasons(rows, products, closed):
+    """rows['sale_date'] is already a real date here: build() converts it first."""
     reason = pd.Series('', index=rows.index)
     reason[rows['sale_date'].isin(pd.to_datetime(closed['closed_on']))] = 'shop_closed'
     reason[~(rows['counter_units'] >= 0)] = 'bad_units'

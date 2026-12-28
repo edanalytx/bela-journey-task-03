@@ -26,3 +26,11 @@ def test_ac3_a_repeat_is_kept_once():
 
 def test_ac4_the_counts_add_up():
     assert COUNTS['entries_read'] == COUNTS['repeats_removed'] + COUNTS['rejected'] + COUNTS['kept'] == 8
+
+
+def test_ac2_closed_days_are_compared_as_real_dates():
+    till = pd.DataFrame({'entry_no': ['X1', 'X2'], 'date': ['01/05/2025', '05/01/2025'], 'product_code': ['G1'] * 2,
+                         'counter_units': [4, 4], 'app_units': [0, 0]})
+    closed = pd.DataFrame({'closed_on': ['2025-05-01']})       # 1 May, not 5 January
+    _, rejected, _ = build(till, pd.read_csv(F / 'offers.csv'), pd.read_csv(F / 'products.csv'), closed)
+    assert rejected.set_index('entry_no')['reason'].to_dict() == {'X1': 'shop_closed'}
